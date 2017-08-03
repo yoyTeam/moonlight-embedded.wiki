@@ -29,7 +29,7 @@
 > sensor 
 + mkdir ~/deps && cd ~/deps
 + git clone https://github.com/RTIMULib/RTIMULib2.git
-+ cd RTIMULi2b && mkdir build && cd build
++ cd RTIMULib2/RTIMULib && mkdir build && cd build
 + cmake .. && make -j4 && sudo make install
 
 > cd ~/deps
